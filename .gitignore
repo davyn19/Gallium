@@ -1,0 +1,60 @@
+# === Python / Django ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Environments
+.env
+.env.*
+venv/
+env/
+ENV/
+.venv/
+
+# Django migrations (uncomment if you don't want to track them, generally NOT recommended)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# === Node / Vue ===
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vue / Vite specific
+.vite/
+.cache/
+
+# === Editor / OS ===
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# === Env / secrets (general) ===
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Logs ===
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Build artifacts ===
+build/
+*.egg-info/
